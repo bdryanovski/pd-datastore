@@ -1,0 +1,12 @@
+[project]
+packages-dir = "libraries"
+
+[[package]]
+name = "pd-signal"
+resolved = "bdryanovski/pd-signal"
+version = "0.0.0-unversioned"
+commit = "e3b05511b121173d2fb3443e894a3c38972e78fe"
+hash = "b6249fa749a5bbdf1cb8b192f3363effd076ce6ba3d48208f30a19924c2dd550"
+type = "unknown"
+source = "tarball"
+path = "libraries/pd-signal"

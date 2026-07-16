@@ -1,0 +1,6 @@
+[project]
+name = "pd-datastore"
+version = "0.1.0"
+
+[dependencies]
+pd-signal = "bdryanovski/pd-signal"
